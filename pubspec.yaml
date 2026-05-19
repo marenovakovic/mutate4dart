@@ -1,0 +1,16 @@
+name: mutate4dart
+description: Mutation testing tool for a single Dart source file.
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  analyzer: ^13.0.0
+  crypto: ^3.0.0
+  path: ^1.9.0
+  yaml: ^3.1.2
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
